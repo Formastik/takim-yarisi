@@ -513,10 +513,48 @@ body:not(.phone) #menu{overflow:auto}
  .phone.tall .score{padding:3px}
 }
 #voiceDialog article{max-height:94dvh;overflow-y:auto;touch-action:pan-y;overscroll-behavior:contain}#voiceDialog .soundHead{position:sticky;top:-1px;background:#102932;z-index:2;border-radius:10px;padding:4px 9px}#voiceDialog article{padding-top:9px}#voiceDialog button{touch-action:manipulation}#voiceDialog input{touch-action:none}#select10{appearance:none;padding-right:30px;background-image:linear-gradient(45deg,transparent 50%,#71f4cf 50%),linear-gradient(135deg,#71f4cf 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+
+/* Main title credit */
+#gameName8 #credit12{
+ display:flex;align-items:center;justify-content:flex-start;width:max-content;max-width:100%;
+ margin:clamp(19px,3vh,33px) 0 0 .43em;transform:skew(6deg);
+ font:500 clamp(16px,1.23vw,20px)/1.35 "Segoe UI",system-ui,sans-serif;
+ text-transform:none;letter-spacing:.015em;color:#f8fbef;white-space:nowrap;
+ text-shadow:0 1px 3px #00181e,0 1px 6px #00181e
+}
+#credit12 b{color:#89f4d6;font-weight:750}
+#credit12:before,#credit12:after{content:"";width:1.4em;height:2px;border-radius:2px;background:var(--gold);margin-right:.65em}
+#credit12:after{display:none;margin:0 0 0 .65em}
+body:not(.phone) #menu #gameName8{margin-bottom:clamp(10px,2.15vh,27px)}
+.phone #gameName8 #credit12{font-size:clamp(14px,1.85vw,17px);margin:5px 0 0 2px}
+.phone.tall #gameName8 #credit12{
+ margin:clamp(11px,1.55vh,18px) auto 0;justify-content:center;
+ font-size:clamp(14px,3.92vw,18px);position:relative;left:.36em;
+ background:linear-gradient(90deg,transparent,#071f29ed 14%,#071f29ed 86%,transparent);
+ padding:3px .35em 4px
+}
+.phone.tall #credit12:after{display:block}
+.phone.tall #menu #menuPanel{padding-top:max(100px,calc(min(26.5vh,51vw) - 34px))}
+@media(max-height:610px){
+ .phone.tall #gameName8 #credit12{margin-top:5px}
+ .phone.tall #menu #menuPanel{padding-top:max(100px,calc(min(30vh,52vw) - 31px))}
+}
+@media(max-height:357px){
+ .phone:not(.tall) #gameName8 #credit12{line-height:1.17;margin-top:2px}
+ .phone:not(.tall) #menu #gameName8{margin-bottom:4px}
+ .phone:not(.tall) #menu #steps button{height:36px}
+ .phone:not(.tall) #menu #goal{margin-top:2px}
+ .phone:not(.tall) #menu .stageHead{margin-top:2px}
+ .phone:not(.tall) #menu #opts{margin-top:2px}
+ .phone:not(.tall) #menu #newtypes{margin-bottom:3px}
+}
+@media(min-height:551px){
+ .phone:not(.tall) #gameName8 #credit12{margin-top:19px}
+}
 </style></head><body>
 <canvas id="c"></canvas><div id="mask"></div>
 <div id="menu">
-<h1 id="gameName8">Takım Silme <span>Yarışı</span></h1>
+<h1 id="gameName8">Takım Silme <span>Yarışı</span><small id="credit12"><em style="font-style:normal">Bir <b>Kaan Erkantar</b> yapımı</em></small></h1>
 <div id="menuPanel"><div class="chooser">
 <div class="modeselect" id="modes" role="group" aria-label="Zorluk"><button>Kolay</button><button>Orta</button><button>Zor</button></div>
 <div class="stageHead"><b id="which"></b><span id="kinds"></span></div>
